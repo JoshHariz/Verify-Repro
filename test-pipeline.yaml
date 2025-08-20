@@ -3,4 +3,4 @@ steps:
   displayName: 'Build projects and run tests'
   inputs:
     command: 'test'
-    projects: '**/*.csproj'
+    projects: '$(Build.SourcesDirectory)/AllSolutions/ProjectTests/ProjectTests.csproj'
